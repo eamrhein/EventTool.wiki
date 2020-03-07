@@ -1,4 +1,4 @@
-## Event Tool Documentation
+## Documentation
 * [Requirements](Requirements)
 * [Backend Design](Backend-Design)
 * [Queries](Queries)
