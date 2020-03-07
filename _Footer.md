@@ -1,3 +1,1 @@
-
-***
-(c) 2020 Eric Amrhein
+2020 Eric Amrhein
