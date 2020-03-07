@@ -1,4 +1,4 @@
-Welcome to the Event Tool wiki!
+## Event Tool Documentation
 * [Requirements](Requirements)
 * [Backend Design](Backend-Design)
 * [Queries](Queries)
